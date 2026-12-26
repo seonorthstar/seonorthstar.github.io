@@ -1,0 +1,369 @@
+trade searched,position,rating,reviews,years in business shown (at least),open 24 hours shown,website button
+Plumber,1,4.7,156,5,yes,yes
+Plumber,2,4.9,70,3,no,yes
+Plumber,3,4.9,136,10,no,yes
+Plumber,4,5.0,263,,yes,yes
+Plumber,5,5.0,129,7,no,no
+Plumber,6,4.9,102,7,yes,yes
+Plumber,7,4.8,49,25,no,yes
+Plumber,8,4.8,83,,no,yes
+Plumber,9,4.8,50,5,no,yes
+Plumber,10,5.0,34,,yes,no
+Plumber,11,4.3,88,10,no,yes
+Plumber,12,4.6,11,3,no,yes
+Plumber,13,4.9,22,5,no,yes
+Plumber,14,5.0,6,,no,yes
+Plumber,15,4.7,15,25,yes,no
+Plumber,16,4.7,168,,no,yes
+Plumber,17,5.0,6,20,yes,yes
+Plumber,18,4.9,79,7,no,yes
+Plumber,19,4.3,159,25,no,yes
+Plumber,20,5.0,18,40,yes,yes
+Electrician,1,5.0,77,3,yes,yes
+Electrician,2,4.8,77,7,yes,yes
+Electrician,3,5.0,19,5,yes,yes
+Electrician,4,4.9,113,25,yes,yes
+Electrician,5,4.9,116,20,no,yes
+Electrician,6,5.0,35,,no,yes
+Electrician,7,4.9,30,10,no,yes
+Electrician,8,4.6,12,25,yes,yes
+Electrician,9,4.9,69,5,yes,yes
+Electrician,10,5.0,53,,no,yes
+Electrician,11,4.6,30,30,yes,yes
+Electrician,12,5.0,3,,yes,yes
+Electrician,13,5.0,47,10,no,yes
+Electrician,14,5.0,2,7,no,yes
+Electrician,15,5.0,13,,yes,yes
+Electrician,16,5.0,1,3,yes,yes
+Electrician,17,,0,,yes,yes
+Electrician,18,5.0,2,,yes,yes
+Electrician,19,4.9,14,45,no,yes
+Electrician,20,4.9,7,15,no,no
+Roofer,1,4.9,167,15,no,yes
+Roofer,2,5.0,13,,yes,yes
+Roofer,3,4.9,160,25,yes,yes
+Roofer,4,4.8,26,30,yes,yes
+Roofer,5,5.0,65,30,yes,yes
+Roofer,6,5.0,54,25,yes,yes
+Roofer,7,5.0,66,,yes,yes
+Roofer,8,5.0,64,,yes,yes
+Roofer,9,5.0,28,30,no,yes
+Roofer,10,4.8,52,10,yes,yes
+Roofer,11,5.0,12,15,yes,yes
+Roofer,12,4.8,41,3,no,yes
+Roofer,13,4.7,73,40,no,yes
+Roofer,14,5.0,22,,yes,yes
+Roofer,15,4.8,65,20,yes,yes
+Roofer,16,4.5,34,15,yes,yes
+Roofer,17,5.0,15,,yes,yes
+Roofer,18,5.0,1,15,yes,no
+Roofer,19,4.1,61,25,yes,yes
+Roofer,20,4.3,32,30,no,yes
+Joiner,1,5.0,29,,no,yes
+Joiner,2,4.9,43,,no,no
+Joiner,3,5.0,19,,no,yes
+Joiner,4,5.0,2,,no,no
+Joiner,5,5.0,4,,yes,yes
+Joiner,6,4.3,6,,yes,no
+Joiner,7,5.0,11,3,no,yes
+Joiner,8,5.0,2,,yes,yes
+Joiner,9,5.0,1,3,no,no
+Joiner,10,5.0,8,15,no,yes
+Joiner,11,5.0,4,,no,no
+Joiner,12,5.0,3,,no,yes
+Joiner,13,5.0,8,,no,yes
+Joiner,14,5.0,4,7,no,no
+Joiner,15,5.0,2,,no,no
+Joiner,16,5.0,4,,no,yes
+Joiner,17,5.0,6,,no,yes
+Joiner,18,3.4,5,,no,no
+Joiner,19,,0,7,no,yes
+Joiner,20,5.0,20,,no,yes
+Builder,1,5.0,8,,no,yes
+Builder,2,5.0,37,,no,yes
+Builder,3,4.8,16,,no,yes
+Builder,4,4.9,19,,no,yes
+Builder,5,4.7,15,,no,yes
+Builder,6,4.8,4,,no,yes
+Builder,7,4.6,12,,no,yes
+Builder,8,5.0,4,,no,yes
+Builder,9,5.0,19,,no,yes
+Builder,10,5.0,2,,no,no
+Builder,11,5.0,8,,no,yes
+Builder,12,5.0,1,,no,no
+Builder,13,5.0,7,,no,no
+Builder,14,3.3,7,,no,yes
+Builder,15,5.0,4,,yes,yes
+Builder,16,4.4,56,,no,yes
+Builder,17,5.0,11,,no,yes
+Builder,18,,0,,yes,yes
+Builder,19,4.0,4,,no,yes
+Builder,20,3.0,2,,no,yes
+Painter,1,5.0,23,,no,no
+Painter,2,4.8,24,5,no,yes
+Painter,3,5.0,12,,no,yes
+Painter,4,4.9,92,5,no,yes
+Painter,5,4.8,14,10,no,yes
+Painter,6,4.8,99,20,no,yes
+Painter,7,5.0,5,20,no,yes
+Painter,8,5.0,9,,yes,yes
+Painter,9,4.6,9,10,yes,yes
+Painter,10,5.0,1,7,yes,no
+Painter,11,5.0,4,15,no,yes
+Painter,12,5.0,1,10,yes,yes
+Painter,13,5.0,2,5,yes,no
+Painter,14,5.0,3,10,no,yes
+Painter,15,4.8,6,40,no,no
+Painter,16,5.0,1,20,no,no
+Painter,17,,0,,no,no
+Painter,18,5.0,3,,no,no
+Painter,19,5.0,39,7,yes,yes
+Painter,20,5.0,1,15,no,no
+Plasterer,1,4.6,38,5,yes,yes
+Plasterer,2,5.0,73,15,no,yes
+Plasterer,3,5.0,39,7,yes,yes
+Plasterer,4,5.0,35,5,no,yes
+Plasterer,5,5.0,16,3,yes,yes
+Plasterer,6,5.0,8,,yes,no
+Plasterer,7,5.0,19,15,yes,no
+Plasterer,8,5.0,4,15,no,no
+Plasterer,9,5.0,3,10,no,yes
+Plasterer,10,5.0,9,20,no,yes
+Plasterer,11,5.0,1,15,no,yes
+Plasterer,12,5.0,15,3,no,yes
+Plasterer,13,5.0,20,3,no,yes
+Plasterer,14,4.5,8,15,no,no
+Plasterer,15,5.0,2,10,no,no
+Plasterer,16,4.5,2,15,no,no
+Plasterer,17,4.8,99,20,no,yes
+Plasterer,18,5.0,3,5,yes,no
+Plasterer,19,5.0,59,5,no,yes
+Plasterer,20,5.0,14,5,yes,yes
+Locksmith,1,5.0,38,5,yes,yes
+Locksmith,2,5.0,124,5,no,yes
+Locksmith,3,5.0,122,20,yes,yes
+Locksmith,4,5.0,185,3,yes,yes
+Locksmith,5,4.9,47,55,yes,yes
+Locksmith,6,5.0,62,7,yes,yes
+Locksmith,7,5.0,6,20,yes,yes
+Locksmith,8,5.0,25,3,yes,yes
+Locksmith,9,5.0,1,10,yes,yes
+Locksmith,10,4.8,24,3,yes,yes
+Locksmith,11,4.9,773,10,no,yes
+Locksmith,12,5.0,48,,no,yes
+Locksmith,13,5.0,2,5,no,yes
+Locksmith,14,5.0,3,25,yes,yes
+Locksmith,15,5.0,136,15,no,yes
+Locksmith,16,,0,,yes,yes
+Locksmith,17,4.4,33,15,no,yes
+Locksmith,18,5.0,26,5,yes,yes
+Locksmith,19,5.0,2,10,yes,yes
+Locksmith,20,5.0,2,,yes,yes
+Landscaper,1,5.0,93,,yes,yes
+Landscaper,2,5.0,10,7,no,yes
+Landscaper,3,5.0,103,10,no,yes
+Landscaper,4,5.0,10,3,no,no
+Landscaper,5,4.7,59,7,no,yes
+Landscaper,6,5.0,15,7,no,yes
+Landscaper,7,4.7,21,15,yes,yes
+Landscaper,8,4.9,28,7,no,yes
+Landscaper,9,5.0,84,7,no,yes
+Landscaper,10,5.0,55,,no,yes
+Landscaper,11,4.7,46,15,no,yes
+Landscaper,12,5.0,5,,no,yes
+Landscaper,13,4.7,15,10,no,yes
+Landscaper,14,5.0,63,3,yes,yes
+Landscaper,15,5.0,1,7,no,no
+Landscaper,16,5.0,7,3,yes,yes
+Landscaper,17,5.0,3,5,yes,no
+Landscaper,18,4.6,20,5,no,yes
+Landscaper,19,5.0,2,,no,no
+Landscaper,20,5.0,9,,no,yes
+Boiler repair,1,4.9,136,10,no,yes
+Boiler repair,2,4.1,56,15,no,no
+Boiler repair,3,4.7,156,5,yes,yes
+Boiler repair,4,4.6,93,15,no,yes
+Boiler repair,5,4.3,159,25,no,yes
+Boiler repair,6,5.0,18,40,yes,yes
+Boiler repair,7,5.0,129,7,no,no
+Boiler repair,8,4.9,22,5,no,yes
+Boiler repair,9,5.0,1,10,no,no
+Boiler repair,10,4.6,11,,no,yes
+Boiler repair,11,5.0,263,,yes,yes
+Boiler repair,12,4.9,70,3,no,yes
+Boiler repair,13,4.9,79,7,no,yes
+Boiler repair,14,4.9,102,7,yes,yes
+Boiler repair,15,4.9,176,7,no,no
+Boiler repair,16,4.8,18,5,no,yes
+Boiler repair,17,4.8,50,5,no,yes
+Boiler repair,18,5.0,39,,no,yes
+Boiler repair,19,4.7,168,,no,yes
+Boiler repair,20,4.9,48,7,no,yes
+Window cleaner,1,4.9,28,7,no,yes
+Window cleaner,2,4.9,25,10,no,yes
+Window cleaner,3,5.0,42,5,no,yes
+Window cleaner,4,5.0,19,5,no,yes
+Window cleaner,5,5.0,22,7,no,yes
+Window cleaner,6,4.8,165,10,no,yes
+Window cleaner,7,4.8,59,15,no,yes
+Window cleaner,8,4.9,45,10,no,yes
+Window cleaner,9,5.0,9,5,yes,yes
+Window cleaner,10,4.5,22,10,no,yes
+Window cleaner,11,5.0,177,7,no,yes
+Window cleaner,12,5.0,1,10,no,yes
+Window cleaner,13,4.6,11,30,no,yes
+Window cleaner,14,4.0,5,10,yes,yes
+Window cleaner,15,,0,7,no,yes
+Window cleaner,16,5.0,25,3,no,yes
+Window cleaner,17,,0,15,no,yes
+Window cleaner,18,5.0,45,3,no,yes
+Window cleaner,19,4.5,31,35,no,yes
+Window cleaner,20,4.5,44,10,no,no
+Tiler,1,5.0,11,,no,yes
+Tiler,2,5.0,6,,no,yes
+Tiler,3,5.0,3,,no,yes
+Tiler,4,5.0,17,,no,yes
+Tiler,5,5.0,3,,no,no
+Tiler,6,5.0,1,,no,yes
+Tiler,7,5.0,2,,no,no
+Tiler,8,,0,,no,yes
+Carpet cleaner,1,5.0,157,20,no,yes
+Carpet cleaner,2,4.9,159,25,no,yes
+Carpet cleaner,3,5.0,40,7,no,yes
+Carpet cleaner,4,4.9,139,50,no,yes
+Carpet cleaner,5,4.9,141,30,no,yes
+Carpet cleaner,6,5.0,33,40,no,yes
+Carpet cleaner,7,4.8,19,10,no,yes
+Carpet cleaner,8,5.0,32,3,yes,yes
+Carpet cleaner,9,5.0,10,7,no,yes
+Carpet cleaner,10,5.0,63,,no,yes
+Carpet cleaner,11,5.0,62,15,no,yes
+Carpet cleaner,12,4.5,44,10,no,no
+Carpet cleaner,13,5.0,7,15,no,yes
+Carpet cleaner,14,5.0,1,,no,yes
+Carpet cleaner,15,5.0,3,,no,yes
+Carpet cleaner,16,4.2,44,15,no,yes
+Carpet cleaner,17,4.6,51,10,no,yes
+Carpet cleaner,18,5.0,113,15,no,yes
+Carpet cleaner,19,4.6,23,10,no,yes
+Carpet cleaner,20,4.8,59,15,no,yes
+Handyman,1,4.6,25,5,no,yes
+Handyman,2,5.0,6,,no,yes
+Handyman,3,5.0,3,7,no,yes
+Handyman,4,4.7,9,10,no,yes
+Handyman,5,5.0,16,7,no,yes
+Handyman,6,4.9,54,10,no,yes
+Handyman,7,5.0,12,,no,no
+Handyman,8,5.0,5,,yes,no
+Handyman,9,4.7,19,,yes,yes
+Handyman,10,,0,10,no,yes
+Handyman,11,5.0,39,7,yes,yes
+Handyman,12,4.9,19,,no,yes
+Handyman,13,5.0,8,15,no,yes
+Handyman,14,,0,,no,no
+Handyman,15,5.0,51,,yes,yes
+Handyman,16,5.0,27,,no,yes
+Handyman,17,,0,,no,yes
+Handyman,18,5.0,1,7,no,no
+Handyman,19,,0,,yes,yes
+Handyman,20,4.3,6,,yes,no
+Tree surgeon,1,4.9,67,,no,yes
+Tree surgeon,2,4.9,88,,no,yes
+Tree surgeon,3,5.0,132,,no,yes
+Tree surgeon,4,5.0,6,3,no,yes
+Tree surgeon,5,5.0,42,,no,yes
+Tree surgeon,6,5.0,11,,no,yes
+Tree surgeon,7,5.0,19,5,yes,yes
+Tree surgeon,8,5.0,50,,no,yes
+Tree surgeon,9,4.4,7,,no,yes
+Tree surgeon,10,5.0,1,,no,yes
+Tree surgeon,11,5.0,50,,no,yes
+Tree surgeon,12,5.0,3,,no,yes
+Tree surgeon,13,5.0,5,,yes,yes
+Tree surgeon,14,5.0,12,,no,yes
+Tree surgeon,15,,0,,no,yes
+Tree surgeon,16,,0,,no,yes
+Tree surgeon,17,5.0,19,,yes,yes
+Tree surgeon,18,5.0,40,,no,yes
+Tree surgeon,19,5.0,1,,yes,no
+Tree surgeon,20,5.0,2,15,no,yes
+Pest control,1,5.0,202,25,yes,yes
+Pest control,2,5.0,4,20,yes,yes
+Pest control,3,4.8,99,15,yes,yes
+Pest control,4,5.0,22,,no,yes
+Pest control,5,5.0,18,,no,yes
+Pest control,6,5.0,5,10,yes,yes
+Pest control,7,5.0,10,,no,yes
+Pest control,8,4.6,8,7,yes,yes
+Pest control,9,5.0,3,,no,yes
+Pest control,10,4.0,4,5,no,yes
+Pest control,11,5.0,40,7,no,yes
+Pest control,12,3.8,9,10,no,yes
+Pest control,13,5.0,1,10,no,yes
+Pest control,14,,0,3,no,yes
+Pest control,15,4.5,22,15,no,yes
+Pest control,16,5.0,18,10,yes,yes
+Pest control,17,,0,,no,yes
+Pest control,18,5.0,1,5,no,yes
+Pest control,19,5.0,265,,no,yes
+Pest control,20,,0,,no,yes
+Mobile mechanic,1,5.0,149,7,no,no
+Mobile mechanic,2,4.6,64,5,no,yes
+Mobile mechanic,3,5.0,8,,no,no
+Mobile mechanic,4,5.0,8,,no,no
+Mobile mechanic,5,5.0,2,,no,yes
+Mobile mechanic,6,5.0,4,,no,no
+Mobile mechanic,7,4.9,17,7,no,no
+Mobile mechanic,8,5.0,10,,no,yes
+Mobile mechanic,9,4.4,28,3,no,no
+Mobile mechanic,10,5.0,4,,no,no
+Mobile mechanic,11,4.2,20,7,no,no
+Mobile mechanic,12,5.0,20,5,no,no
+Mobile mechanic,13,,0,,yes,no
+Mobile mechanic,14,5.0,14,,no,yes
+Mobile mechanic,15,3.9,26,7,no,no
+Mobile mechanic,16,5.0,175,,yes,yes
+Mobile mechanic,17,5.0,19,10,yes,no
+Mobile mechanic,18,,0,,no,no
+Mobile mechanic,19,5.0,17,,no,yes
+Mobile mechanic,20,5.0,5,5,yes,yes
+Fencing,1,5.0,52,3,yes,yes
+Fencing,2,5.0,69,5,yes,yes
+Fencing,3,5.0,2,10,yes,yes
+Fencing,4,5.0,103,10,no,yes
+Fencing,5,5.0,45,,no,yes
+Fencing,6,5.0,22,,no,yes
+Fencing,7,5.0,28,10,no,yes
+Fencing,8,4.9,8,15,no,yes
+Fencing,9,5.0,13,25,yes,yes
+Fencing,10,4.7,21,15,yes,yes
+Fencing,11,5.0,61,7,no,yes
+Fencing,12,5.0,10,3,no,no
+Fencing,13,4.5,8,10,yes,no
+Fencing,14,5.0,63,3,yes,yes
+Fencing,15,,0,,no,yes
+Fencing,16,4.9,261,,no,yes
+Fencing,17,5.0,3,3,no,yes
+Fencing,18,5.0,1,3,no,no
+Fencing,19,,0,5,no,yes
+Fencing,20,5.0,10,7,no,yes
+Drain unblocking,1,5.0,105,,yes,no
+Drain unblocking,2,5.0,298,,yes,yes
+Drain unblocking,3,4.7,168,,no,yes
+Drain unblocking,4,4.8,66,,yes,yes
+Drain unblocking,5,4.9,140,,yes,yes
+Drain unblocking,6,,0,,yes,yes
+Drain unblocking,7,2.8,9,,yes,yes
+Drain unblocking,8,5.0,1,,no,yes
+Drain unblocking,9,4.3,15,,yes,yes
+Garage door repair,1,5.0,65,,no,yes
+Garage door repair,2,4.6,12,,no,yes
+Garage door repair,3,5.0,38,,no,yes
+Garage door repair,4,5.0,21,,no,yes
+Garage door repair,5,4.5,8,,no,yes
+Garage door repair,6,5.0,23,,no,yes
+Garage door repair,7,4.8,26,,yes,yes
+Garage door repair,8,5.0,3,,no,yes
+Garage door repair,9,5.0,1,,yes,no
+Garage door repair,10,5.0,12,,no,yes
+Garage door repair,11,,0,,no,yes
